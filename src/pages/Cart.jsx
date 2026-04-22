@@ -133,7 +133,7 @@ export default function Cart() {
 
               {/* Ad above Proceed to Checkout – d3 (div-gpt-ad-1771592354782-0) */}
               <div className="w-full max-w-full overflow-visible min-h-[120px] py-4 flex justify-center items-center my-6">
-                <AdSlot divId="div-gpt-ad-1771592354782-0" size="rectangle" />
+                <AdSlot adSlot="3503714080" displayName="display3" size="rectangle" />
               </div>
 
               <div className="flex justify-center gap-4">
@@ -156,7 +156,7 @@ export default function Cart() {
 
               {/* Ad below Proceed to Checkout – reward (div-gpt-ad-1771592484126-0) */}
               <div className="w-full flex justify-center items-center my-6">
-                <AdSlot divId="div-gpt-ad-1771592484126-0" size="banner" className="w-full min-h-[90px]" />
+                <AdSlot adSlot="2382204108" displayName="display2" size="banner" className="w-full min-h-[90px]" />
               </div>
             </>
           )}

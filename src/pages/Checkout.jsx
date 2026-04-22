@@ -198,7 +198,7 @@ export default function Checkout() {
 
               {/* Ad above Place Order – d3 (div-gpt-ad-1771592354782-0) */}
               <div className="w-full flex justify-center items-center my-6">
-                <AdSlot divId="div-gpt-ad-1771592354782-0" size="rectangle" className="w-full min-h-[90px]" />
+                <AdSlot adSlot="3503714080" displayName="display3" size="rectangle" className="w-full min-h-[90px]" />
               </div>
 
               <button
@@ -210,7 +210,7 @@ export default function Checkout() {
 
               {/* Ad below Place Order – reward (div-gpt-ad-1771592484126-0) */}
               <div className="w-full flex justify-center items-center my-6">
-                <AdSlot divId="div-gpt-ad-1771592484126-0" size="rectangle" className="w-full min-h-[90px]" />
+                <AdSlot adSlot="2382204108" displayName="display2" size="rectangle" className="w-full min-h-[90px]" />
               </div>
             </form>
           </div>

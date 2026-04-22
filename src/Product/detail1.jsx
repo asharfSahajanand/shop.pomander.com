@@ -201,7 +201,7 @@ export default function ProductDetails() {
 
               {/* d3 – above Add to Cart; min-height so slot has size when GPT runs */}
               <div className="flex justify-center w-full min-w-0 min-h-[280px] my-6 overflow-visible">
-                <AdSlot divId="div-gpt-ad-1771592354782-0" size="rectangle" />
+                <AdSlot adSlot="3503714080" displayName="display3" size="rectangle" />
               </div>
 
               <button
@@ -226,7 +226,7 @@ export default function ProductDetails() {
 
               {/* reward – below Add to Cart (div-gpt-ad-1771592484126-0); min-height so slot has size when GPT runs */}
               <div className="flex justify-center w-full min-w-0 min-h-[280px] my-6 overflow-visible">
-                <AdSlot divId="div-gpt-ad-1771592484126-0" size="banner" />
+                <AdSlot adSlot="2382204108" displayName="display2" size="banner" />
               </div>
             </div>
 

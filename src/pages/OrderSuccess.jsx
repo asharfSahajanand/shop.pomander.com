@@ -23,7 +23,7 @@ export default function OrderSuccess() {
 
           {/* Ad above Continue Shopping – d3 (rectangle) */}
           <div className="w-full max-w-full overflow-visible min-h-[200px] sm:min-h-[280px] flex justify-center items-center my-6">
-            <AdSlot divId="div-gpt-ad-1771592354782-0" size="rectangle" />
+            <AdSlot adSlot="3503714080" displayName="display3" size="rectangle" />
           </div>
 
           <Link
@@ -35,7 +35,7 @@ export default function OrderSuccess() {
 
           {/* Ad below Continue Shopping – reward (rectangle) */}
           <div className="w-full max-w-full overflow-visible min-h-[200px] sm:min-h-[280px] flex justify-center items-center mt-6">
-            <AdSlot divId="div-gpt-ad-1771592484126-0" size="rectangle" />
+            <AdSlot adSlot="2382204108" displayName="display2" size="rectangle" />
           </div>
 
         </div>

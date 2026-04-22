@@ -1,78 +1,39 @@
-import { useEffect, useRef } from "react";
+import { useEffect } from "react";
 
-export default function AdSlot({ divId, size = "banner", className = "" }) {
-  const divRef = useRef(null);
-  const refreshedInViewRef = useRef(false);
-
+export default function AdSlot({ adSlot, displayName = "display", size = "banner", className = "" }) {
   useEffect(() => {
-    if (!divId || typeof window === "undefined") return;
-    const runDisplay = () => {
-      try {
-        if (!window.googletag || !divRef.current || !document.getElementById(divId)) return;
-        const doDisplay = () => {
-          requestAnimationFrame(() => {
-            requestAnimationFrame(() => {
-              try {
-                window.googletag.cmd.push(function () {
-                  window.googletag.display(divId);
-                });
-              } catch (e) {
-                console.warn("Ad display error:", e);
-              }
-            });
-          });
-        };
-        if (window.googletag.apiReady) {
-          doDisplay();
-        } else {
-          window.googletag = window.googletag || { cmd: [] };
-          window.googletag.cmd.push(doDisplay);
-        }
-      } catch (e) {
-        console.warn("Ad display error:", e);
-      }
-    };
-    runDisplay();
-  }, [divId]);
-
-  useEffect(() => {
-    if (!divId || !divRef.current || typeof window === "undefined" || !window.googletag) return;
-    const el = divRef.current;
-    const observer = new IntersectionObserver(
-      (entries) => {
-        const entry = entries[0];
-        if (!entry?.isIntersecting || refreshedInViewRef.current) return;
-        refreshedInViewRef.current = true;
+    // Push ad after mount
+    const timer = setTimeout(() => {
+      if (typeof window !== "undefined" && window.adsbygoogle) {
         try {
-          window.googletag.cmd.push(function () {
-            const pubads = window.googletag.pubads();
-            if (!pubads) return;
-            const slots = pubads.getSlots();
-            const slot = slots.find((s) => s.getSlotElementId() === divId);
-            if (slot) pubads.refresh([slot]);
-          });
-        } catch (_) {}
-      },
-      { rootMargin: "50px", threshold: 0.1 }
-    );
-    observer.observe(el);
-    return () => observer.disconnect();
-  }, [divId]);
+          (window.adsbygoogle = window.adsbygoogle || []).push({});
+        } catch (e) {
+          console.warn("AdSense push error:", e);
+        }
+      }
+    }, 100);
+    return () => clearTimeout(timer);
+  }, [adSlot]);
 
   const isRectangle = size === "rectangle";
   const sizeClass = isRectangle
     ? "w-full max-w-full min-w-0 min-h-[280px] mx-auto overflow-visible sm:max-w-[336px]"
     : "w-full max-w-full min-w-0 min-h-[90px] sm:min-h-[280px] mx-auto overflow-visible sm:max-w-[728px]";
 
+  const clientId = "ca-pub-2402953735246121";
+
   return (
     <div className="w-full max-w-full min-w-0 overflow-visible flex flex-col items-center">
       <p className="text-xs text-gray-500 text-center mb-1">Advertisement</p>
-      <div
-        ref={divRef}
-        id={divId}
-        className={`${sizeClass} ${className}`}
-        style={{ overflow: "visible", maxWidth: "100%" }}
+      <ins 
+        className={`adsbygoogle ${sizeClass} ${className}`}
+        style={{ display: 'block', overflow: 'visible', maxWidth: '100%' }}
+        data-ad-client={clientId}
+        data-ad-slot={adSlot}
+        data-ad-format="auto"
+        data-full-width-responsive="true"
       />
+      {/* pomanderplace{displayName} */}
     </div>
   );
 }
