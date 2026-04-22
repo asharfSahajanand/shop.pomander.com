@@ -13,7 +13,7 @@ export default function ShippingPolicy() {
 
               <div>
                 <p>
-                  At Camorex, we are committed to delivering your orders in a timely, secure, and reliable manner.
+                  At Pomander, we are committed to delivering your orders in a timely, secure, and reliable manner.
                 </p>
               </div>
 
@@ -126,7 +126,7 @@ export default function ShippingPolicy() {
               </div>
 
               {/* Business Info */}
-              <div>
+              {/* <div>
                 <h2 className="text-xl font-bold text-gray-800 mb-3">
                   Business Information
                 </h2>
@@ -144,7 +144,7 @@ export default function ShippingPolicy() {
                     410, Canopus Mall, Ghod Dod Road, Surat, Gujarat – 395007, India
                   </p>
                 </div>
-              </div>
+              </div> */}
 
               {/* Contact */}
               <div>
@@ -153,10 +153,10 @@ export default function ShippingPolicy() {
                 </h2>
                 <div className="bg-indigo-50 p-5 rounded-lg border border-indigo-100">
                   <p className="mb-1">
-                    <strong>📧 Email:</strong> sales@pagalworlid.com
+                    <strong>📧 Email:</strong> sales@Pomanderplace.com
                   </p>
                   <p className="mb-1">
-                    <strong>📞 Phone / WhatsApp:</strong> +91 78741 35575
+                    Pomanderplace.com
                   </p>
                   <p>
                     <strong>Support Hours:</strong> Monday to Saturday: 10:00 AM – 6:00 PM

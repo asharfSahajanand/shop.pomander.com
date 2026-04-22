@@ -13,7 +13,7 @@ export default function TermsConditions() {
 
               <div>
                 <p className="mb-2 font-semibold">
-                  Welcome to Camorex.
+                  Welcome to Pomander.
                 </p>
                 <p>
                   These Terms & Conditions govern your use of our website and the purchase of products from us.
@@ -26,7 +26,7 @@ export default function TermsConditions() {
                   1. Business Information
                 </h2>
 
-                <div className="bg-gray-50 p-5 rounded-lg border border-gray-100 text-sm">
+                {/* <div className="bg-gray-50 p-5 rounded-lg border border-gray-100 text-sm">
                   <p className="mb-2">
                     <strong>Legal Business Name:</strong><br />
                     BAKULBHAI DURLABHBHAI DOMADIYA HUF
@@ -43,7 +43,7 @@ export default function TermsConditions() {
                     <strong>Registered Address:</strong><br />
                     410, Canopus Mall, Ghod Dod Road, Surat, Gujarat – 395007, India
                   </p>
-                </div>
+                </div> */}
               </div>
 
               {/* Use of Website */}
@@ -138,7 +138,7 @@ export default function TermsConditions() {
                   9. Intellectual Property
                 </h2>
                 <p>
-                  All website content is the property of Camorex.
+                  All website content is the property of Pomander.
                 </p>
               </div>
 
@@ -203,10 +203,10 @@ export default function TermsConditions() {
 
                 <div className="bg-indigo-50 p-5 rounded-lg border border-indigo-100">
                   <p className="mb-1">
-                    <strong>📧 Email:</strong> sales@pagalworlid.com
+                    <strong>📧 Email:</strong> sales@Pomanderplace.com
                   </p>
                   <p className="mb-1">
-                    <strong>📞 Phone / WhatsApp:</strong> +91 78741 35575
+                    Pomanderplace.com
                   </p>
                   <p>
                     <strong>Support Hours:</strong> Monday to Saturday: 10:00 AM – 6:00 PM

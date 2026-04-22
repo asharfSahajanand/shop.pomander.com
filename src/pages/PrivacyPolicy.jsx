@@ -13,14 +13,14 @@ export default function PrivacyPolicy() {
 
               <div>
                 <p className="mb-4">
-                  At Camorex, we respect your privacy and are committed to protecting the personal information you share with us. This Privacy Policy explains how we collect, use, disclose, and safeguard your information when you visit or make a purchase from our website.
+                  At Pomander, we respect your privacy and are committed to protecting the personal information you share with us. This Privacy Policy explains how we collect, use, disclose, and safeguard your information when you visit or make a purchase from our website.
                 </p>
                 <p>
                   By accessing or using our website, you agree to the terms of this Privacy Policy.
                 </p>
               </div>
 
-              <div>
+              {/* <div>
                 <h2 className="text-xl font-bold text-gray-800 mb-3">
                   1. Business Information
                 </h2>
@@ -44,7 +44,7 @@ export default function PrivacyPolicy() {
                     410, Canopus Mall, Ghod Dod Road, Surat, Gujarat – 395007, India
                   </p>
                 </div>
-              </div>
+              </div> */}
 
               <div>
                 <h2 className="text-xl font-bold text-gray-800 mb-3">
@@ -155,7 +155,7 @@ export default function PrivacyPolicy() {
                   6. Payment Security
                 </h2>
                 <p>
-                  All payments on Camorex are processed through secure and trusted third-party payment gateways. We do not store your debit/credit card details.
+                  All payments on Pomander are processed through secure and trusted third-party payment gateways. We do not store your debit/credit card details.
                 </p>
               </div>
 
@@ -204,10 +204,10 @@ export default function PrivacyPolicy() {
 
                 <div className="bg-indigo-50 p-5 rounded-lg border border-indigo-100">
                   <p className="mb-1">
-                    <strong>📧 Email:</strong> sales@pagalworlid.com
+                    <strong>📧 Email:</strong> sales@Pomanderplace.com
                   </p>
                   <p className="mb-1">
-                    <strong>📞 Phone / WhatsApp:</strong> +91 78741 35575
+                    Pomanderplace.com
                   </p>
                   <p>
                     <strong>Support Hours:</strong> Monday to Saturday: 10:00 AM – 6:00 PM

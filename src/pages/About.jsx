@@ -13,7 +13,7 @@ export default function About() {
 
               <div>
                 <p className="mb-4">
-                  Camorex.com is owned and operated by BAKULBHAI DURLABHBHAI DOMADIYA HUF, India.
+                  Pomander.com
                 </p>
               </div>
 
@@ -22,10 +22,10 @@ export default function About() {
                   Who We Are
                 </h2>
                 <p className="mb-4">
-                  Camorex is operated by a legally registered Indian business entity:
+                  Pomander is operated by a legally registered Indian business entity.
                 </p>
 
-                <div className="bg-gray-50 p-6 rounded-lg border border-gray-100 mb-4">
+                {/* <div className="bg-gray-50 p-6 rounded-lg border border-gray-100 mb-4">
                   <p className="mb-2">
                     <strong>Legal Business Name:</strong><br />
                     BAKULBHAI DURLABHBHAI DOMADIYA HUF
@@ -40,10 +40,10 @@ export default function About() {
                     <strong>GST Number:</strong><br />
                     24AAHHB0806L1ZL
                   </p>
-                </div>
+                </div> */}
               </div>
 
-              <div>
+              {/* <div>
                 <h3 className="text-xl font-bold text-gray-800 mb-3">
                   Our Registered Address
                 </h3>
@@ -57,14 +57,14 @@ export default function About() {
                 <p>
                   This address is our official place of business and is used for all legal, billing, and compliance purposes.
                 </p>
-              </div>
+              </div> */}
 
               <div>
                 <h2 className="text-2xl font-bold text-gray-800 mb-4">
                   Our Vision
                 </h2>
                 <p className="mb-4">
-                  At Camorex, our vision is to make fashionable clothing accessible to everyone without compromising on quality, transparency, or customer trust.
+                  At Pomander, our vision is to make fashionable clothing accessible to everyone without compromising on quality, transparency, or customer trust.
                 </p>
                 <p className="mb-2">
                   We aim to build long-term relationships with our customers by providing:
@@ -130,7 +130,7 @@ export default function About() {
 
               <div>
                 <h2 className="text-2xl font-bold text-gray-800 mb-4">
-                  Why Choose Camorex
+                  Why Choose Pomander
                 </h2>
                 <ul className="space-y-2 font-medium">
                   <li>✔ Registered Indian Business</li>
@@ -155,7 +155,7 @@ export default function About() {
                   Thank You
                 </h2>
                 <p>
-                  Thank you for choosing Camorex.<br />
+                  Thank you for choosing Pomander.<br />
                   We value your trust and look forward to serving you.
                 </p>
               </div>

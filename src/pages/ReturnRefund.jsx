@@ -8,7 +8,7 @@ export default function ReturnRefund() {
           <h1 class="text-3xl md:text-4xl font-bold text-center text-gray-800 mb-8">Return &amp; Refund Policy</h1>
 
           <p className="mt-3 text-sm text-gray-600 leading-relaxed">
-            At Camorex, customer satisfaction is important to us. We strive
+            At Pomander, customer satisfaction is important to us. We strive
             to offer quality products and a smooth shopping experience.
             If you are not completely satisfied with your purchase, we’re here
             to help.
@@ -67,18 +67,13 @@ export default function ReturnRefund() {
               <p>
                 Email:{" "}
                 <a
-                  href="mailto:sales@pagalworlid.com"
+                  href="mailto:sales@Pomanderplace.com"
                   className="text-blue-600 hover:underline"
                 >
-                  sales@pagalworlid.com
+                  sales@Pomanderplace.com
                 </a>
               </p>
-              <p>
-                Phone / WhatsApp:{" "}
-                <span className="text-blue-600">
-                  +91 78741 35575
-                </span>
-              </p>
+              
             </div>
 
             <p className="mt-4 text-sm text-gray-600">Please mention:</p>
@@ -197,7 +192,7 @@ export default function ReturnRefund() {
 </section>
 
 {/* ================= BUSINESS INFORMATION ================= */}
-<section className="mt-12">
+{/* <section className="mt-12">
 <h2 class="text-xl font-bold text-gray-800 mb-3">Business Information</h2>
 
   <div className="mt-4 rounded-md border border-gray-200 bg-gray-50 p-4 text-sm text-gray-700">
@@ -216,7 +211,7 @@ export default function ReturnRefund() {
       410, Canopus Mall, Ghod Dod Road, Surat, Gujarat – 395007, India
     </p>
   </div>
-</section>
+</section> */}
 
 
 {/* ================= NEED HELP ================= */}
@@ -234,17 +229,14 @@ export default function ReturnRefund() {
     <p>
       📧 <span className="font-medium">Email:</span>{" "}
       <a
-        href="mailto:sales@pagalworlid.com"
+        href="mailto:sales@Pomanderplace.com"
         className="text-blue-600 hover:underline"
       >
-        sales@pagalworlid.com
+        sales@Pomanderplace.com
       </a>
     </p>
 
-    <p className="mt-2">
-      📞 <span className="font-medium">Phone / WhatsApp:</span>{" "}
-      <span className="text-blue-600">+91 78741 35575</span>
-    </p>
+  
   </div>
 </section>
 

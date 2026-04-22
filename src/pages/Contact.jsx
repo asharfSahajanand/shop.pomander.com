@@ -43,7 +43,7 @@ export default function Contact() {
         <div className="mx-auto max-w-4xl text-center">
           <h1 className="text-3xl font-bold text-gray-800 sm:text-4xl">Contact Us</h1>
           <p className="mt-3 text-gray-600">
-            We're here to help! At Camorex, customer satisfaction is our priority. If you have any questions regarding your order or our products, please feel free to reach out.
+            We're here to help! At Pomander, customer satisfaction is our priority. If you have any questions regarding your order or our products, please feel free to reach out.
           </p>
         </div>
 
@@ -120,16 +120,10 @@ export default function Contact() {
                     <IconEmail />
                     <div>
                       <p className="font-medium text-gray-800">Email</p>
-                      <p className="text-sm text-gray-600">sales@pagalworlid.com</p>
+                      <p className="text-sm text-gray-600">sales@Pomanderplace.com</p>
                     </div>
                   </div>
-                  <div className="flex gap-3">
-                    <IconPhone />
-                    <div>
-                      <p className="font-medium text-gray-800">Phone / WhatsApp</p>
-                      <p className="text-sm text-gray-600">+91 78741 35575</p>
-                    </div>
-                  </div>
+                
                   <div className="flex gap-3">
                     <IconClock />
                     <div>
@@ -142,19 +136,19 @@ export default function Contact() {
                   </div>
                 </div>
 
-                <h3 className="mt-6 text-lg font-bold text-gray-800">Registered Office Address</h3>
+                {/* <h3 className="mt-6 text-lg font-bold text-gray-800">Registered Office Address</h3>
                 <p className="mt-1 text-sm text-gray-600">
                   410, Canopus Mall, Ghod Dod Road, Surat, Gujarat - 395007 India
-                </p>
+                </p> */}
 
-                <div className="mt-6 rounded-lg border border-blue-200 bg-blue-50 p-4">
+                {/* <div className="mt-6 rounded-lg border border-blue-200 bg-blue-50 p-4">
                   <h3 className="font-bold text-gray-800">Business Information</h3>
                   <ul className="mt-2 space-y-1 text-sm text-gray-700">
                     <li><strong>Legal Name:</strong> BAKULBHAI DURLABHBHAI DOMADIYA HUF</li>
                     <li><strong>Nature:</strong> Clothing & Fashion E-commerce</li>
                     <li><strong>GST Number:</strong> 24AAHHBOBOBL1ZL</li>
                   </ul>
-                </div>
+                </div> */}
 
                 <h3 className="mt-6 text-lg font-bold text-gray-800">How Can We Help You?</h3>
                 <ul className="mt-2 list-inside list-disc space-y-1 text-sm text-gray-600">
@@ -178,7 +172,7 @@ export default function Contact() {
         <div className="mx-auto mt-16 max-w-2xl text-center">
           <h2 className="text-2xl font-bold text-gray-800">Thank You for Reaching Out</h2>
           <p className="mt-2 text-gray-600">
-            Thank you for choosing Camorex. We appreciate your trust and look forward to assisting you.
+            Thank you for choosing Pomander. We appreciate your trust and look forward to assisting you.
           </p>
         </div>
       </main>
